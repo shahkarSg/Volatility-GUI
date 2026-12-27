@@ -54,6 +54,11 @@ A Windows graphical interface for [Volatility 3](https://github.com/volatilityfo
 - You must configure their paths before running analysis plugins.
 - Analysis capabilities depend on the selected Volatility plugin and the memory dump.
 
+## Source Code
+
+The source code is not currently publicly available.
+Only the compiled application is provided for download.
+
 ## Version
 
 Current version: **1.0.0**
