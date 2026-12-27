@@ -1,28 +1,60 @@
-## Volatility GUI v1.0.0
+# Volatility GUI
 
-A Windows graphical interface for Volatility 3, designed to simplify memory forensics and analysis.
+A Windows graphical interface for [Volatility 3](https://github.com/volatilityfoundation/volatility3), designed to make memory forensics analysis easier and more accessible.
 
-### Features
+## Download
+
+**[Download Volatility GUI v1.0.0](https://github.com/shahkarSg/Volatility-GUI/releases/tag/v1.0.0)**
+
+## Features
+
 - Load memory dump files for analysis.
-- Select a Volatility plugin and a specific process (PID), or analyze all processes.
+- Select a Volatility plugin to run.
+- Select a specific process (PID) or analyze all processes.
 - Execute analysis with a single click.
-- Display analysis results in an organized and structured ListView.
-- Search within individual columns of the results.
-- Sort analysis results by any column.
-- Export all analysis results or individual rows.
-- View and copy selected data for easier investigation.
+- Display results in an organized and structured ListView.
+- Search within individual result columns.
+- Sort results by any column.
+- Export all results or individual rows.
+- Copy selected data for further investigation.
+- View the actual Volatility command being executed.
 
-### Requirements
-- Windows 10/11
-- Python installed separately
-- Volatility 3 installed separately
+## Requirements
 
-### Installation
-1. Download `Volatility-GUI-v1.0.0.zip`.
-2. Extract the ZIP file.
+- Windows 10 or Windows 11.
+- Python installed separately.
+- Volatility 3 installed separately.
+- Compatible Python and Volatility 3 environment.
+
+## Installation
+
+1. Download `Volatility-GUI-v1.0.0.zip` from the Releases page.
+2. Extract the ZIP archive.
 3. Open the `Volatility-v1.0.0` folder.
 4. Run `Volatility.exe`.
-5. Configure the Python and Volatility 3 paths in application settings.
+5. Open application settings.
+6. Configure the Python and Volatility 3 installation paths.
 
-### Notes
-Python and Volatility 3 are not included in this package. Their paths must be configured in the application settings before running analysis.
+## How to Use
+
+1. Select a memory dump file.
+2. Choose the desired Volatility plugin.
+3. Select a process or choose all processes, if supported by the selected plugin.
+4. Click Run to start the analysis.
+5. Review, search, and sort the results.
+6. Export the complete results or individual rows when needed.
+
+## Screenshots
+
+Screenshots of the application will be added soon.
+
+## Important Notes
+
+- Python and Volatility 3 are not included in the application package.
+- You must configure their paths before running analysis plugins.
+- Analysis capabilities depend on the selected Volatility plugin and the memory dump.
+
+## Version
+
+Current version: **1.0.0**
+
