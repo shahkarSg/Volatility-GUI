@@ -46,7 +46,7 @@ A Windows graphical interface for [Volatility 3](https://github.com/volatilityfo
 
 ## Screenshots
 
-Screenshots of the application will be added soon.
+![Volatility GUI - Main Window](screenshots/main.png)
 
 ## Important Notes
 
